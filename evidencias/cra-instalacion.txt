@@ -1,0 +1,67 @@
+
+Creating a new React app in C:\Users\Usuario\Downloads\lab12\ajax-react-lab.
+
+Installing packages. This might take a couple of minutes.
+Installing react, react-dom, and react-scripts with cra-template...
+
+
+added 1289 packages in 2m
+
+275 packages are looking for funding
+  run `npm fund` for details
+
+Initialized a git repository.
+
+Installing template dependencies using npm...
+
+added 17 packages, and removed 1 package in 11s
+
+274 packages are looking for funding
+  run `npm fund` for details
+Removing template package using npm...
+
+
+removed 1 package, and audited 1305 packages in 10s
+
+274 packages are looking for funding
+  run `npm fund` for details
+
+30 vulnerabilities (9 low, 3 moderate, 17 high, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+Created git commit.
+
+Success! Created ajax-react-lab at C:\Users\Usuario\Downloads\lab12\ajax-react-lab
+Inside that directory, you can run several commands:
+
+  npm start
+    Starts the development server.
+
+  npm run build
+    Bundles the app into static files for production.
+
+  npm test
+    Starts the test runner.
+
+  npm run eject
+    Removes this tool and copies build dependencies, configuration files
+    and scripts into the app directory. If you do this, you can’t go back!
+
+We suggest that you begin by typing:
+
+  cd ajax-react-lab
+  npm start
+
+Happy hacking!
+
+real	2m39.600s
+user	0m0.199s
+sys	0m0.168s
+exit 0

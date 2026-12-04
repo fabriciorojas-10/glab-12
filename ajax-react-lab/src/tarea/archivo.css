@@ -1,0 +1,207 @@
+/* Identidad visual de la tarea: un archivo nocturno con acento ámbar sobre la base de Bootstrap 5. */
+:root {
+  --archivo-noche: #141a33;
+  --archivo-tinta: #252d52;
+  --archivo-ambar: #f2b441;
+  --archivo-papel: #f5f2ec;
+  --archivo-linea: #e2ddd2;
+  --bs-body-font-family: 'Inter Variable', system-ui, sans-serif;
+  --bs-body-bg: var(--archivo-papel);
+  --bs-primary: var(--archivo-tinta);
+  --bs-primary-rgb: 37, 45, 82;
+  --bs-border-radius: 0.8rem;
+}
+
+body {
+  background: var(--archivo-papel);
+}
+
+.archivo-cabecera {
+  color: #fff;
+  padding: 2.75rem 0 2.25rem;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(242, 180, 65, 0.18), transparent 32%),
+    radial-gradient(circle at 88% 0%, rgba(122, 136, 255, 0.25), transparent 38%),
+    linear-gradient(135deg, var(--archivo-noche), var(--archivo-tinta));
+}
+
+.archivo-cabecera h1 {
+  font-family: 'Sora Variable', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.archivo-sello {
+  color: var(--archivo-ambar);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+.archivo-lema {
+  color: rgba(255, 255, 255, 0.72);
+  margin: 0.4rem 0 1.4rem;
+}
+
+.archivo-busqueda .input-group-text {
+  background: #fff;
+  border-color: #fff;
+  color: var(--archivo-tinta);
+}
+
+.archivo-busqueda .form-control {
+  border-color: #fff;
+}
+
+.archivo-busqueda .form-control:focus {
+  box-shadow: 0 0 0 0.3rem rgba(242, 180, 65, 0.45);
+}
+
+.archivo-estado {
+  min-width: 3rem;
+  justify-content: center;
+}
+
+.archivo-filtros {
+  background: #fff;
+  border: 1px solid var(--archivo-linea);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem 1.1rem;
+  box-shadow: 0 10px 30px -24px rgba(20, 26, 51, 0.6);
+}
+
+.archivo-filtros .form-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b6f80;
+  margin-bottom: 0.3rem;
+}
+
+.archivo-resumen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.5rem;
+  margin: 1.4rem 0 1rem;
+  color: #4a4f63;
+}
+
+.archivo-peticion {
+  margin-left: auto;
+  font-family: Consolas, monospace;
+  font-size: 0.8rem;
+  color: #6b6f80;
+  background: #ebe6dc;
+  border-radius: 0.4rem;
+  padding: 0.15rem 0.5rem;
+}
+
+.archivo-atenuado {
+  opacity: 0.45;
+  transition: opacity 0.2s;
+}
+
+.archivo-tarjeta {
+  border: 1px solid var(--archivo-linea);
+  box-shadow: 0 8px 24px -22px rgba(20, 26, 51, 0.7);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.archivo-tarjeta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -20px rgba(20, 26, 51, 0.6);
+}
+
+.archivo-avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.9rem;
+  background: var(--archivo-tinta);
+  color: var(--archivo-ambar);
+  font-family: 'Sora Variable', sans-serif;
+  font-weight: 700;
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+.archivo-nombre {
+  font-family: 'Sora Variable', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.archivo-genero {
+  font-weight: 600;
+  background: #ece9f8;
+  color: #3d3a8c;
+}
+
+.archivo-genero.genero-female {
+  background: #fbe7ef;
+  color: #9b2c5a;
+}
+
+.archivo-genero.genero-male {
+  background: #e3eefb;
+  color: #1f4f8f;
+}
+
+.archivo-genero.genero-na,
+.archivo-genero.genero-none {
+  background: #eceae4;
+  color: #5a5647;
+}
+
+.archivo-datos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem 1rem;
+  margin: 0;
+}
+
+.archivo-datos dt {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8a8d9b;
+}
+
+.archivo-datos dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.archivo-vacio {
+  text-align: center;
+  border: 2px dashed var(--archivo-linea);
+  border-radius: 1rem;
+  padding: 2.5rem 1rem;
+  color: #6b6f80;
+}
+
+/* Bootstrap toma el fondo de los campos de --bs-body-bg; aquí se dejan en blanco para que destaquen. */
+.archivo .form-control,
+.archivo .form-select {
+  background-color: #fff;
+}
+
+/* En pantallas angostas se oculta la lupa, así que el campo pasa a ser la esquina izquierda del grupo. */
+@media (max-width: 575.98px) {
+  .archivo-busqueda .form-control {
+    border-top-left-radius: var(--bs-border-radius-lg) !important;
+    border-bottom-left-radius: var(--bs-border-radius-lg) !important;
+  }
+}

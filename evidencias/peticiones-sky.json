@@ -1,0 +1,14 @@
+[
+  {
+    "t": 1796395208719,
+    "url": "https://swapi.dev/api/people/?search=sky",
+    "estado": "enviada",
+    "ms": 1129
+  },
+  {
+    "t": 1796395208724,
+    "url": "https://swapi.dev/api/people/?search=sky",
+    "estado": "HTTP 200",
+    "ms": 1134
+  }
+]

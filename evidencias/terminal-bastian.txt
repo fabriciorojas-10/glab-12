@@ -1,0 +1,82 @@
+=== Equipo ===
+BASTIAN PS C:\Users\Usuario\Downloads\lab12> whoami
+Usuario
+BASTIAN PS C:\Users\Usuario\Downloads\lab12> hostname
+BASTIAN-PC
+BASTIAN PS C:\Users\Usuario\Downloads\lab12> node --version
+v24.15.0
+BASTIAN PS C:\Users\Usuario\Downloads\lab12> npm.cmd --version
+11.12.1
+=== Proyecto ===
+BASTIAN PS C:\Users\Usuario\Downloads\lab12\ajax-react-lab> git log --oneline
+cd81f9f Tarea: campo de texto sin la X nativa y filtros apilados en movil
+183e0f0 Tarea: buscador Ajax en tiempo real con filtros, orden alfabetico y todos los resultados de SWAPI
+2755071 Pasos 9 y 10: CharacterLoader con boton Cargar Personajes
+4ddaa83 Pasos 6 y 7: DataLoader
+72dece0 Importa el CSS de Bootstrap que necesita React-Bootstrap
+9ce2dfc Pasos 2 a 4: Axios, React-Bootstrap y CharacterList
+5ec29d8 Initialize project using Create React App
+BASTIAN PS C:\Users\Usuario\Downloads\lab12\ajax-react-lab> npm.cmd ls react axios react-bootstrap bootstrap react-scripts --depth=0
+ajax-react-lab@0.1.0 C:\Users\Usuario\Downloads\lab12\ajax-react-lab
++-- axios@1.22.0
++-- bootstrap@5.3.9
++-- react-bootstrap@2.10.10
++-- react-scripts@5.0.1
+`-- react@19.3.1
+
+BASTIAN PS C:\Users\Usuario\Downloads\lab12\ajax-react-lab> Get-ChildItem src -Recurse -Include *.js, *.css -Name
+App.css
+App.js
+App.test.js
+CharacterList.js
+CharacterLoader.js
+DataLoader.js
+index.css
+index.js
+reportWebVitals.js
+setupTests.js
+tarea\archivo.css
+tarea\BarraBusqueda.js
+tarea\BuscadorPersonajes.js
+tarea\filtros.js
+tarea\FiltrosPersonajes.js
+tarea\swapi.js
+tarea\TarjetaPersonaje.js
+=== Swapi ===
+BASTIAN PS C:\Users\Usuario\Downloads\lab12\ajax-react-lab> $r = Invoke-RestMethod "https://swapi.dev/api/people/?search=sky"; $r.count; $r.results.name
+3
+Luke Skywalker
+Anakin Skywalker
+Shmi Skywalker
+BASTIAN PS C:\Users\Usuario\Downloads\lab12\ajax-react-lab> $p = Invoke-RestMethod "https://swapi.dev/api/people/"; "count=$($p.count) por_pagina=$($p.results.Count) next=$($p.next)"
+count=82 por_pagina=10 next=https://swapi.dev/api/people/?page=2
+=== Build ===
+BASTIAN PS C:\Users\Usuario\Downloads\lab12\ajax-react-lab> npm.cmd run build
+
+> ajax-react-lab@0.1.0 build
+> react-scripts build
+
+(node:640) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Creating an optimized production build...
+Compiled successfully.
+
+File sizes after gzip:
+
+  101.15 kB  build\static\js\main.ad530391.js
+  33.74 kB   build\static\css\main.6fa3fc59.css
+  1.78 kB    build\static\js\453.99d092bc.chunk.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+

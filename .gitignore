@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+qa/
+.venv/
+__pycache__/
+*.zip
+~$*
+referencias/
