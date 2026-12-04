@@ -7,3 +7,6 @@ __pycache__/
 *.zip
 ~$*
 referencias/
+entregables/capturas/*-centro.png
+entregables/capturas/t13-movil-arriba.png
+entregables/capturas/t13-movil-abajo.png

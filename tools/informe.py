@@ -260,7 +260,7 @@ def par_de_capturas(izquierda, derecha, nombre):
 
 
 # Los títulos de paso de la guía no deben quedar solos al final de una página.
-for i in (22, 23, 26, 29, 30, 34, 37, 38, 41, 42, 45, 46, 49, 54, 56, 59, 60, 63, 67, 69, 77, 78, 82, 83, 84, 88, 91):
+for i in (22, 23, 26, 29, 30, 34, 37, 38, 41, 42, 45, 46, 49, 54, 56, 59, 60, 63, 67, 69, 77, 78, 82, 83, 84, 88, 91, 92, 99):
     Paragraph(blocks[i], doc._body).paragraph_format.keep_with_next = True
 
 # ================================================================ Portada
